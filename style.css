@@ -1,0 +1,231 @@
+/* 共通 */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ヘッダー */
+.main-header, .sub-header, .page-header {
+  position: relative;
+  width: 100%;
+}
+
+.main-header {
+  position: absolute;   /* 背景の上に重ねる */
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* ロゴとナビを左右に分ける */
+  align-items: flex-start;        /* 上に揃える */
+  padding: 20px 40px;
+  box-sizing: border-box;
+  z-index: 10;
+}
+
+/* PROFILE ヘッダー画像を画面いっぱいにする */
+.sub-header {
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  margin: 0;      /* 上下左右の余白を消す */
+  padding: 0;
+}
+
+.sub-header img {
+  width: 100%;    /* 横幅いっぱいに広げる */
+  height: 150%;   /* 縦横比を維持 */
+  object-fit: cover;
+  display: block; /* 下に余計な隙間を作らない */
+}
+
+
+.logo {
+  flex: 0 0 auto;
+}
+
+.logo img{
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.main-nav {
+  position: absolute;
+  top: 20px;   /* 上から20px */
+  right: 20px; /* 右から20px */
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column; /* ← 縦並び */
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav li a {
+  font-weight: bold;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+
+.hero img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Profile */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  margin: 40px 0;
+  gap:40px;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+
+.profile.right {
+  flex-direction: row;
+  text-align: left;
+}
+
+.profile.left {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.profile .photo img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+/* PROFILE メンバー画像ボックス */
+.img-box {
+  width: 200px;     /* 横幅を統一 */
+  height: 200px;    /* 高さを統一 */
+  overflow: hidden; /* はみ出した部分を隠す */
+  border-radius: 10px; /* 角丸にするなら */
+  position:relative;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* トリミングして枠にフィット */
+  object-position: center;
+  display: block;
+}
+
+/* Discography */
+.discography-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+
+.album img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.album .title {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.album .date {
+  font-size: 14px;
+  color: #555;
+}
+
+/* NEWS 見出し */
+.news-header-box {
+  display: inline-block;
+  color: #000000;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 40px auto;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* NEWS コンテンツ */
+.news-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.news-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.news-item .content {
+  font-size: 16px;
+  flex: 1;
+  margin-right: 20px;
+}
+
+.news-item .date {
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.news-container hr {
+  border: none;
+  border-top: 1px solid #666;
+  margin: 10px 0;
+}
+
+.pager {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* 奇数番目（1,3,5,7人目）だけ背景色あり */
+.profile:nth-of-type(odd) {
+  background-color: #f0f0f0; /* 薄いグレー背景 */
+  padding: 60px 20px;       /* ← 上下をちょっと太めに */
+}
+
+/* 偶数番目は背景なし */
+.profile:nth-of-type(even) {
+  background-color: transparent;
+  padding: 8px 30px;       /* 高さを揃えるために同じ余白を指定 */
+}
+
+/* プロフィール共通 */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stray Kids | News</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- NEWS専用CSS -->
+  <style>
+    .main-header {
+      position: absolute;  /* 右上に固定 */
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      z-index: 10;
+    }
+
+    .logo img {
+      height: 40px;
+    }
+
+    .main-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column; /* ← 縦並び */
+      gap: 10px;
+    }
+
+    .main-nav li a {
+      font-weight: bold;
+      font-size: 14px;
+    }
+  </style>
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <!-- 左上ロゴ -->
+    <div class="logo">
+      <img src="images/logo-black.png" alt="Stray Kids Logo">
+    </div>
+    <!-- 右上メニュー -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="profile.html">PROFILE</a></li>
+        <li><a href="discography.html">DISCOGRAPHY</a></li>
+      </ul>
+    </nav>
+    <div class="news-header-box">NEWS</div>
+  </header>
+
+  <main class="news-container">
+    <div class="news-item">
+      <div class="content">Stray Kids、韓国公演スタジアムにて実施の公開サウンドチェック！</div>
+      <div class="date">2025.04.25</div>
+    </div>
+    <hr>
+    <div class="news-item">
+      <div class="content">Stray Kids JAPAN 3rd Mini Album「Hollow」の詳細発表！</div>
+      <div class="date">2025.04.25</div>
+    </div>
+    <hr>
+    <div class="news-item">
+      <div class="content">Stray Kids World Tour &lt;dominATE JAPAN&gt; 追加情報決定！</div>
+      <div class="date">2025.04.25</div>
+    </div>
+    <hr>
+    <div class="news-item">
+      <div class="content">Stray Kids JAPAN 3rd Mini Album「Hollow」予約販売開始！</div>
+      <div class="date">2025.04.24</div>
+    </div>
+    <hr>
+    <div class="news-item">
+      <div class="content">Stray Kids JAPAN 3rd Mini Album「Hollow」オンラインイベント決定！</div>
+      <div class="date">2025.04.21</div>
+    </div>
+    <hr>
+    <div class="news-item">
+      <div class="content">Stray Kids World Tour &lt;dominATE JAPAN&gt; アップグレードシート販売！</div>
+      <div class="date">2025.04.17</div>
+    </div>
+    <hr>
+
+    <div class="pager">&lt; 1/70 &gt;</div>
+  </main>
+</body>
+</html>
+
